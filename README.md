@@ -1,0 +1,2 @@
+# Kinoai
+Affordable ai maker
